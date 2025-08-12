@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\itp\\summer\\.Net\\day2\\demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|d:\\itp\\summer\\.net\\day2\\demo\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|d:\\itp\\summer\\.net\\day2\\demo\\demo\\employeesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|solutionrelative:demo\\employeesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|d:\\itp\\summer\\.net\\day2\\demo\\demo\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|solutionrelative:demo\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|d:\\itp\\summer\\.net\\day2\\demo\\demo\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|solutionrelative:demo\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|d:\\itp\\summer\\.net\\day2\\demo\\demo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E6A022-4A2B-497B-BB94-17E6D3480BF5}|demo\\demo.csproj|solutionrelative:demo\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeesData.cs",
+              "DocumentMoniker": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\EmployeesData.cs",
+              "RelativeDocumentMoniker": "demo\\EmployeesData.cs",
+              "ToolTip": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\EmployeesData.cs",
+              "RelativeToolTip": "demo\\EmployeesData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:01:12.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Employee.cs",
+              "RelativeDocumentMoniker": "demo\\Employee.cs",
+              "ToolTip": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Employee.cs",
+              "RelativeToolTip": "demo\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T08:52:26.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Helper.cs",
+              "RelativeDocumentMoniker": "demo\\Helper.cs",
+              "ToolTip": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Helper.cs",
+              "RelativeToolTip": "demo\\Helper.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAC4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T08:23:29.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Student.cs",
+              "RelativeDocumentMoniker": "demo\\Student.cs",
+              "ToolTip": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Student.cs",
+              "RelativeToolTip": "demo\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T07:09:35.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Program.cs",
+              "RelativeDocumentMoniker": "demo\\Program.cs",
+              "ToolTip": "D:\\itp\\summer\\.Net\\day2\\demo\\demo\\Program.cs*",
+              "RelativeToolTip": "demo\\Program.cs*",
+              "ViewState": "AgIAADsBAAAAAAAAAAAAAEoBAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T06:22:33.527Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
